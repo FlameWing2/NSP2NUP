@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-NSP2NUP — conversor de .nsp/.xci/.nsz/.xcz a un único archivo .nup para Peanuts Native / Banana Native.
+NSP2NUP — conversor de .nsp/.xci/.nsz/.xcz a un único archivo .nup para Peanuts Native.
 
 Usa el importador oficial de Peanuts Native (nximport_cli, de github.com/igawa6/peanuts-native, dm/peanuts/import)
 para escribir el .nup. Este programa solo hace de interfaz: elige archivos, comprueba que sean del mismo juego,
@@ -471,7 +471,7 @@ class FileList(ttk.Frame):
 class App(tk.Tk):
     def __init__(self):
         super().__init__()
-        self.title(f"{APP_NAME} — NSP a NUP para Peanuts / Banana Native")
+        self.title(f"{APP_NAME} — NSP a NUP para Peanuts Native")
         self.minsize(720, 640)
         self.cfg = load_config()
         self.q = queue.Queue()
@@ -665,7 +665,7 @@ class App(tk.Tk):
                     self.job = None
                     if msg[1]:
                         self.var_status.set("Terminado.")
-                        messagebox.showinfo(APP_NAME, f"Se creó el archivo:\n{msg[1]}\n\nCópialo al dispositivo; Peanuts / Banana Native se encarga de los shaders.")
+                        messagebox.showinfo(APP_NAME, f"Se creó el archivo:\n{msg[1]}\n\nCópialo al dispositivo; Peanuts Native se encarga de los shaders.")
                     else:
                         self.var_status.set("Cancelado.")
                         self.bar["value"] = 0

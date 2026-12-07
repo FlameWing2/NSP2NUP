@@ -1,8 +1,10 @@
 # NSP2NUP
 
-Convierte un juego de Nintendo Switch (`.nsp`, `.xci`, `.nsz`, `.xcz`), con su actualización y sus DLC, en **un único archivo `.nup`** para [Peanuts Native](https://github.com/igawa6/peanuts-native) o Banana Native.
+Convierte un juego de Nintendo Switch (`.nsp`, `.xci`, `.nsz`, `.xcz`), con su actualización y sus DLC, en **un único archivo `.nup`** para [Peanuts Native](https://github.com/igawa6/peanuts-native).
 
-**Solo crea el `.nup`.** No genera shaders, packs ni carpetas `TITLEID-work`: copias el `.nup` al dispositivo y Peanuts / Banana Native se encarga de obtener y compilar los shaders.
+**Solo crea el `.nup`.** No genera shaders, packs ni carpetas `TITLEID-work`: copias el `.nup` al dispositivo y Peanuts Native se encarga de obtener y compilar los shaders.
+
+> **Compatibilidad:** de momento solo funciona con **Peanuts Native** (probado en una Odin 3). Banana Native no está soportado por ahora.
 
 ## Descarga
 
