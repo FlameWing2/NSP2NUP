@@ -1,0 +1,28 @@
+NSP2NUP - Avisos de terceros
+============================
+
+NSP2NUP.exe (la interfaz) se distribuye bajo licencia MIT (ver LICENSE.txt).
+El paquete incluye software de terceros, cada uno con su licencia:
+
+nximport_cli.exe
+  - Importador de Peanuts Native (https://github.com/igawa6/peanuts-native,
+    carpeta dm/peanuts/import). Licencia MIT.
+    -> nximport_cli-peanuts-native-MIT.txt
+  - Incluye el descompresor de Zstandard (Meta Platforms, Inc.). Licencia BSD.
+    -> zstd-BSD.txt
+  - Enlazado estáticamente con zlib (Jean-loup Gailly y Mark Adler). Licencia zlib.
+    -> zlib.txt
+  - Enlazado estáticamente con el runtime de MinGW-w64 (winpthreads).
+    -> mingw-w64-winpthreads.txt
+    (libgcc se distribuye bajo GPL con la GCC Runtime Library Exception, que
+    permite distribuir programas compilados con GCC sin condiciones adicionales.)
+
+NSP2NUP.exe (empaquetado con PyInstaller)
+  - Intérprete de Python. Licencia PSF.          -> Python-PSF.txt
+  - Tcl/Tk (Tkinter). Licencia tipo BSD.         -> Tcl.txt, Tk.txt
+  - Cargador de PyInstaller. GPL 2 con excepción que permite distribuir
+    programas empaquetados con él bajo cualquier licencia.
+                                                 -> PyInstaller-GPL-con-excepcion.txt
+
+NSP2NUP no incluye claves (prod.keys / title.keys) ni contenido de ningún juego.
+Cada usuario debe usar sus propias claves y sus propias copias de los juegos.

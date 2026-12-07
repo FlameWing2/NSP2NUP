@@ -1,0 +1,20 @@
+# Compilación de PyInstaller
+build/
+dist/
+*.spec
+__pycache__/
+*.pyc
+
+# Binarios y paquetes (van en Releases, no en el código)
+*.exe
+*.zip
+nximport_cli
+
+# NUNCA subir claves ni juegos
+*.keys
+*.nsp
+*.xci
+*.nsz
+*.xcz
+*.nup
+*.nup.tmp
